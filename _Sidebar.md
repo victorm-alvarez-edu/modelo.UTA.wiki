@@ -1,10 +1,10 @@
-* Introducción
-* Desenvolvemento informático do control do modelo didáctico de UTA
-* Scripts para os ESP8266
-* Preparación da RaspberryPi
-* Uso manual do modelo didáctico da UTA, a través dun dispositivo móbil
-  1. Módulo recuperador
-  2. Módulo batería frío/calor
-  3. Módulo ventilador retorno
-  4. Módulo ventilador impulsión
-  5. Módulo comportas regulación
+* [Introducción](https://github.com/victorm-alvarez-edu/modelo.UTA/)
+* [Desenvolvemento informático do control do modelo didáctico de UTA](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Desenvolvemento-do-control-da)
+* [Scripts para os ESP8266](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Desenvolvemento-do-control-da-UTA)
+* [Preparación da RaspberryPi](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Desenvolvemento-do-control-da-UTA)
+* [Uso manual do modelo didáctico da UTA, a través dun dispositivo móbil](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Instrucci%C3%B3ns-de-uso-en-modo-manual)
+  1. [Módulo recuperador](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Instrucci%C3%B3ns-de-uso-en-modo-manual)
+  2. [Módulo batería frío/calor](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Instrucci%C3%B3ns-de-uso-en-modo-manual)
+  3. [Módulo ventilador retorno](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Instrucci%C3%B3ns-de-uso-en-modo-manual)
+  4. [Módulo ventilador impulsión](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Instrucci%C3%B3ns-de-uso-en-modo-manual)
+  5. [Módulo comportas regulación](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Instrucci%C3%B3ns-de-uso-en-modo-manual)
