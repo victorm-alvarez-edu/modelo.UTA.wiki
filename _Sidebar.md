@@ -1,4 +1,4 @@
-* [Introducción](https://github.com/victorm-alvarez-edu/modelo.UTA/)
+* [Introducción](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/)
 * [Desenvolvemento informático do control do modelo didáctico de UTA](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Desenvolvemento-do-control-da-UTA)
 * [Scripts para os ESP8266](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Desenvolvemento-do-control-da-UTA)
 * [Preparación da RaspberryPi](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Desenvolvemento-do-control-da-UTA)
