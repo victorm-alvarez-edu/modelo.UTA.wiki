@@ -1,5 +1,5 @@
 * [Introducción](https://github.com/victorm-alvarez-edu/modelo.UTA/)
-* [Desenvolvemento informático do control do modelo didáctico de UTA](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Desenvolvemento-do-control-da)
+* [Desenvolvemento informático do control do modelo didáctico de UTA](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Desenvolvemento-do-control-da-UTA)
 * [Scripts para os ESP8266](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Desenvolvemento-do-control-da-UTA)
 * [Preparación da RaspberryPi](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Desenvolvemento-do-control-da-UTA)
 * [Uso manual do modelo didáctico da UTA, a través dun dispositivo móbil](https://github.com/victorm-alvarez-edu/modelo.UTA/wiki/Instrucci%C3%B3ns-de-uso-en-modo-manual)
